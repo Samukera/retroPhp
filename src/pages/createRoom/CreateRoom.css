@@ -1,0 +1,138 @@
+.create-room-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(1200px 480px at 15% 0%, #fff9ec 0%, transparent 60%), 
+              radial-gradient(900px 500px at 85% 100%, #efe4ce 0%, transparent 55%), 
+              linear-gradient(160deg, #f8f4ea, #e6dbc8);
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  margin: 0 0 10px;
+  color: #2f2a22;
+}
+
+.page-header p {
+  font-size: 1.1rem;
+  color: #7b7264;
+  margin: 0;
+}
+
+.forms-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .forms-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+}
+
+.form-section {
+  background: #fffdf7;
+  border: 1px solid #d6cbb6;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(45, 36, 20, 0.12);
+}
+
+.form-section h2 {
+  margin: 0 0 20px;
+  font-size: 1.3rem;
+  color: #2f2a22;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2f2a22;
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d7c8ad;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 1rem;
+  background: #fffefb;
+  color: #2f2a22;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: 2px solid #d8c39b;
+  border-color: #c7b18b;
+}
+
+.form-group input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.14s ease, opacity 0.14s ease;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  opacity: 0.94;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #2f2a22;
+  color: #fff8e8;
+}
+
+.btn-secondary {
+  background: #2f7d52;
+  color: #fff8e8;
+}
+
+.error-message {
+  background: #f8d7da;
+  border: 1px solid #f5c9d0;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 20px;
+}
